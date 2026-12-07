@@ -34,7 +34,7 @@
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/v3/stack-dark.svg" />
-    <img src="./assets/v3/stack-light.svg" alt="Stack" width="100%" />
+    <img src="./assets/v3/stack-light.svg" alt="Stack: Python, FastAPI, Flask, Node.js, Java, TypeScript, JavaScript, React, Next.js, PostgreSQL, DynamoDB, Redis, S3, AWS, Docker, Kubernetes, Argo CD, Terraform, GitHub Actions, Datadog, Sentry, Git, Linux, Bash" width="100%" />
   </picture>
 </div>
 
@@ -44,25 +44,6 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/v3/work-dark.svg" />
     <img src="./assets/v3/work-light.svg" alt="Work" width="100%" />
-  </picture>
-</div>
-
-<br/>
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/v3/divider-dark.svg" />
-    <img src="./assets/v3/divider-light.svg" alt="" width="420" />
-  </picture>
-</div>
-
-
-<br/>
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/v3/footer-dark.svg" />
-    <img src="./assets/v3/footer-light.svg" alt="Clarity over ceremony" width="100%" />
   </picture>
 </div>
 
