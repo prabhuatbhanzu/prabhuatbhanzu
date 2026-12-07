@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="136" height="136" viewBox="0 0 136 136" role="img" aria-label="Git" shape-rendering="geometricPrecision">
+<title>Git</title>
+<g opacity="0" transform="translate(0,6)">
+<animate attributeName="opacity" from="0" to="1" begin="1.41s" dur="0.5s" fill="freeze"/>
+<animateTransform attributeName="transform" type="translate" from="0 6" to="0 0" begin="1.41s" dur="0.6s" calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1" fill="freeze"/>
+<rect x="8" y="8" width="120" height="120" rx="28" fill="#141C28" stroke="#2A3648" stroke-width="2"><animate attributeName="stroke" values="#2A3648;#F05032;#2A3648;#2A3648" keyTimes="0;0.06;0.14;1" dur="12s" begin="10.5s" repeatCount="indefinite"/></rect>
+<rect x="8" y="8" width="120" height="120" rx="28" fill="#F05032" opacity="0"><animate attributeName="opacity" values="0;0.14;0;0" keyTimes="0;0.06;0.14;1" dur="12s" begin="10.5s" repeatCount="indefinite"/></rect>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="3.6s" begin="1.6s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" keyTimes="0;0.5;1"/>
+<path transform="translate(40.0,40.0) scale(2.3333)" fill="#F05032" d="M23.546 10.93L13.067.452c-.604-.603-1.582-.603-2.188 0L8.708 2.627l2.76 2.76c.645-.215 1.379-.07 1.889.441.516.515.658 1.258.438 1.9l2.658 2.66c.645-.223 1.387-.078 1.9.435.721.72.721 1.884 0 2.604-.719.719-1.881.719-2.6 0-.539-.541-.674-1.337-.404-1.996L12.86 8.955v6.525c.176.086.342.203.488.348.713.721.713 1.883 0 2.6-.719.721-1.889.721-2.609 0-.719-.719-.719-1.879 0-2.598.182-.18.387-.316.605-.406V8.835c-.217-.091-.424-.222-.6-.401-.545-.545-.676-1.342-.396-2.009L7.636 3.7.45 10.881c-.6.605-.6 1.584 0 2.189l10.48 10.477c.604.604 1.582.604 2.186 0l10.43-10.43c.605-.603.605-1.582 0-2.187"/>
+</g>
+</g>
+</svg>
