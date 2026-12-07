@@ -7,3 +7,4 @@ Small notes on changes to this profile repo.
 - 2026-12-07: Noted the daily schedule of the contribution graphics workflow.
 - 2026-12-07: Noted the daily schedule of the work card workflow.
 - 2026-12-07: Recorded that the README uses light and dark SVG variants.
+- 2026-12-07: Noted that the header, about, stack and work cards live under assets/v3.
