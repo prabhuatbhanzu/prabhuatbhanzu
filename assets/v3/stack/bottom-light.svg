@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="43" viewBox="0 431 2000 43" aria-hidden="true" text-rendering="geometricPrecision" shape-rendering="geometricPrecision">
+<defs>
+<linearGradient id="sweep" gradientUnits="userSpaceOnUse" x1="-2000" y1="0" x2="0" y2="0"><stop offset="0%" stop-color="#0B5FFF" stop-opacity="0"/><stop offset="50%" stop-color="#0B5FFF" stop-opacity="0.10"/><stop offset="100%" stop-color="#0B5FFF" stop-opacity="0"/><animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="4000 0" dur="9s" repeatCount="indefinite"/></linearGradient>
+</defs>
+<rect width="2000" height="474" rx="28" fill="#FFFFFF" stroke="#C9D4E3"/>
+<rect width="2000" height="474" rx="28" fill="url(#sweep)"/>
+</svg>

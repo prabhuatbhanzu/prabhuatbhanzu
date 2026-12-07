@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="154" height="154" viewBox="1616 123 154 154" role="img" aria-label="Terraform" text-rendering="geometricPrecision" shape-rendering="geometricPrecision">
+<defs>
+<linearGradient id="sweep" gradientUnits="userSpaceOnUse" x1="-2000" y1="0" x2="0" y2="0"><stop offset="0%" stop-color="#5EB1FF" stop-opacity="0"/><stop offset="50%" stop-color="#5EB1FF" stop-opacity="0.10"/><stop offset="100%" stop-color="#5EB1FF" stop-opacity="0"/><animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="4000 0" dur="9s" repeatCount="indefinite"/></linearGradient>
+</defs>
+<rect width="2000" height="474" rx="28" fill="#0E1520" stroke="#2A3648"/>
+<rect width="2000" height="474" rx="28" fill="url(#sweep)"/>
+<g opacity="0" transform="translate(1629,136)">
+<animate attributeName="opacity" from="0" to="1" begin="0.75s" dur="0.5s" fill="freeze"/>
+<animateTransform attributeName="transform" type="translate" from="1629 148" to="1629 136" begin="0.75s" dur="0.6s" calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1" fill="freeze"/>
+<rect width="128" height="128" rx="30" fill="#141C28" stroke="#2A3648" stroke-width="2"><animate attributeName="stroke" values="#2A3648;#844FBA;#2A3648;#2A3648" keyTimes="0;0.06;0.14;1" dur="12s" begin="5.0s" repeatCount="indefinite"/></rect>
+<rect width="128" height="128" rx="30" fill="#844FBA" opacity="0"><animate attributeName="opacity" values="0;0.12;0;0" keyTimes="0;0.06;0.14;1" dur="12s" begin="5.0s" repeatCount="indefinite"/></rect>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="3.6s" begin="1.8s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" keyTimes="0;0.5;1"/>
+<path transform="translate(34.0,34.0) scale(2.5000)" fill="#844FBA" d="M1.44 0v7.575l6.561 3.79V3.787zm21.12 4.227l-6.561 3.791v7.574l6.56-3.787zM8.72 4.23v7.575l6.561 3.787V8.018zm0 8.405v7.575L15.28 24v-7.578z"/>
+</g>
+</g>
+</svg>
