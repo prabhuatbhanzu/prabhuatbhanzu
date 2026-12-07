@@ -6,3 +6,4 @@ Small notes on changes to this profile repo.
 - 2026-12-07: Documented that profile graphics come from the real contribution calendar.
 - 2026-12-07: Noted the daily schedule of the contribution graphics workflow.
 - 2026-12-07: Noted the daily schedule of the work card workflow.
+- 2026-12-07: Recorded that the README uses light and dark SVG variants.
