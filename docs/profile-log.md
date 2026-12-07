@@ -13,3 +13,4 @@ Small notes on changes to this profile repo.
 - 2026-12-07: Recorded the footer tagline: Clarity over ceremony.
 - 2026-12-07: Noted the footer links to bhanzu.com and Exploring Infinities.
 - 2026-12-07: Noted that SETUP.md covers refreshing the graphics locally.
+- 2026-12-07: Recorded that private contributions are now included on the profile.
