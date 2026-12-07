@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="154" height="154" viewBox="1154 277 154 154" role="img" aria-label="Tailwind CSS" text-rendering="geometricPrecision" shape-rendering="geometricPrecision">
+<defs>
+<linearGradient id="sweep" gradientUnits="userSpaceOnUse" x1="-2000" y1="0" x2="0" y2="0"><stop offset="0%" stop-color="#5EB1FF" stop-opacity="0"/><stop offset="50%" stop-color="#5EB1FF" stop-opacity="0.10"/><stop offset="100%" stop-color="#5EB1FF" stop-opacity="0"/><animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="4000 0" dur="9s" repeatCount="indefinite"/></linearGradient>
+</defs>
+<rect width="2000" height="474" rx="28" fill="#0E1520" stroke="#2A3648"/>
+<rect width="2000" height="474" rx="28" fill="url(#sweep)"/>
+<g opacity="0" transform="translate(1167,290)">
+<animate attributeName="opacity" from="0" to="1" begin="1.29s" dur="0.5s" fill="freeze"/>
+<animateTransform attributeName="transform" type="translate" from="1167 302" to="1167 290" begin="1.29s" dur="0.6s" calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1" fill="freeze"/>
+<rect width="128" height="128" rx="30" fill="#141C28" stroke="#2A3648" stroke-width="2"><animate attributeName="stroke" values="#2A3648;#06B6D4;#2A3648;#2A3648" keyTimes="0;0.06;0.14;1" dur="12s" begin="9.5s" repeatCount="indefinite"/></rect>
+<rect width="128" height="128" rx="30" fill="#06B6D4" opacity="0"><animate attributeName="opacity" values="0;0.12;0;0" keyTimes="0;0.06;0.14;1" dur="12s" begin="9.5s" repeatCount="indefinite"/></rect>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="3.6s" begin="1.61s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" keyTimes="0;0.5;1"/>
+<path transform="translate(34.0,34.0) scale(2.5000)" fill="#06B6D4" d="M12.001,4.8c-3.2,0-5.2,1.6-6,4.8c1.2-1.6,2.6-2.2,4.2-1.8c0.913,0.228,1.565,0.89,2.288,1.624 C13.666,10.618,15.027,12,18.001,12c3.2,0,5.2-1.6,6-4.8c-1.2,1.6-2.6,2.2-4.2,1.8c-0.913-0.228-1.565-0.89-2.288-1.624 C16.337,6.182,14.976,4.8,12.001,4.8z M6.001,12c-3.2,0-5.2,1.6-6,4.8c1.2-1.6,2.6-2.2,4.2-1.8c0.913,0.228,1.565,0.89,2.288,1.624 c1.177,1.194,2.538,2.576,5.512,2.576c3.2,0,5.2-1.6,6-4.8c-1.2,1.6-2.6,2.2-4.2,1.8c-0.913-0.228-1.565-0.89-2.288-1.624 C10.337,13.382,8.976,12,6.001,12z"/>
+</g>
+</g>
+</svg>

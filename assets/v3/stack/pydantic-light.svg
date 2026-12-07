@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="154" height="154" viewBox="538 123 154 154" role="img" aria-label="Pydantic" text-rendering="geometricPrecision" shape-rendering="geometricPrecision">
+<defs>
+<linearGradient id="sweep" gradientUnits="userSpaceOnUse" x1="-2000" y1="0" x2="0" y2="0"><stop offset="0%" stop-color="#0B5FFF" stop-opacity="0"/><stop offset="50%" stop-color="#0B5FFF" stop-opacity="0.10"/><stop offset="100%" stop-color="#0B5FFF" stop-opacity="0"/><animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="4000 0" dur="9s" repeatCount="indefinite"/></linearGradient>
+</defs>
+<rect width="2000" height="474" rx="28" fill="#FFFFFF" stroke="#C9D4E3"/>
+<rect width="2000" height="474" rx="28" fill="url(#sweep)"/>
+<g opacity="0" transform="translate(551,136)">
+<animate attributeName="opacity" from="0" to="1" begin="0.33s" dur="0.5s" fill="freeze"/>
+<animateTransform attributeName="transform" type="translate" from="551 148" to="551 136" begin="0.33s" dur="0.6s" calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1" fill="freeze"/>
+<rect width="128" height="128" rx="30" fill="#F3F7FC" stroke="#C9D4E3" stroke-width="2"><animate attributeName="stroke" values="#C9D4E3;#E92063;#C9D4E3;#C9D4E3" keyTimes="0;0.06;0.14;1" dur="12s" begin="1.5s" repeatCount="indefinite"/></rect>
+<rect width="128" height="128" rx="30" fill="#E92063" opacity="0"><animate attributeName="opacity" values="0;0.12;0;0" keyTimes="0;0.06;0.14;1" dur="12s" begin="1.5s" repeatCount="indefinite"/></rect>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="3.6s" begin="0.54s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" keyTimes="0;0.5;1"/>
+<path transform="translate(34.0,34.0) scale(2.5000)" fill="#E92063" d="m23.826 17.316-4.23-5.866-6.847-9.496c-.348-.48-1.151-.48-1.497 0l-6.845 9.494-4.233 5.868a.925.925 0 0 0 .46 1.417l11.078 3.626h.002a.92.92 0 0 0 .572 0h.002l11.077-3.626c.28-.092.5-.31.59-.592a.916.916 0 0 0-.13-.825h.002ZM12.001 4.07l4.44 6.158-4.152-1.36c-.032-.01-.066-.008-.098-.016a.8.8 0 0 0-.096-.016c-.032-.004-.062-.016-.094-.016s-.062.012-.094.016a.74.74 0 0 0-.096.016c-.032.006-.066.006-.096.016L7.59 10.221l-.026.008 4.44-6.158h-.002Zm-6.273 8.7 4.834-1.583.516-.168v9.19L2.41 17.372l3.317-4.6Zm7.197 7.437V11.02l5.35 1.752 3.316 4.598-8.666 2.838Z"/>
+</g>
+</g>
+</svg>

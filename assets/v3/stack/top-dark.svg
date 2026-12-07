@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="123" viewBox="0 0 2000 123" role="img" aria-label="Stack" text-rendering="geometricPrecision" shape-rendering="geometricPrecision">
+<defs>
+<linearGradient id="sweep" gradientUnits="userSpaceOnUse" x1="-2000" y1="0" x2="0" y2="0"><stop offset="0%" stop-color="#5EB1FF" stop-opacity="0"/><stop offset="50%" stop-color="#5EB1FF" stop-opacity="0.10"/><stop offset="100%" stop-color="#5EB1FF" stop-opacity="0"/><animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="4000 0" dur="9s" repeatCount="indefinite"/></linearGradient>
+</defs>
+<rect width="2000" height="474" rx="28" fill="#0E1520" stroke="#2A3648"/>
+<rect width="2000" height="474" rx="28" fill="url(#sweep)"/>
+<text x="64" y="72" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="36" font-weight="600">Stack</text>
+<rect x="64" y="92" width="84" height="6" rx="3" fill="#5EB1FF"><animate attributeName="width" values="84;140;84" dur="6s" repeatCount="indefinite"/></rect>
+</svg>

@@ -1,12 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="136" height="136" viewBox="0 0 136 136" role="img" aria-label="Sentry" shape-rendering="geometricPrecision">
-<title>Sentry</title>
-<g opacity="0" transform="translate(0,6)">
-<animate attributeName="opacity" from="0" to="1" begin="1.35s" dur="0.5s" fill="freeze"/>
-<animateTransform attributeName="transform" type="translate" from="0 6" to="0 0" begin="1.35s" dur="0.6s" calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1" fill="freeze"/>
-<rect x="8" y="8" width="120" height="120" rx="28" fill="#141C28" stroke="#2A3648" stroke-width="2"><animate attributeName="stroke" values="#2A3648;#E8EEF6;#2A3648;#2A3648" keyTimes="0;0.06;0.14;1" dur="12s" begin="10.0s" repeatCount="indefinite"/></rect>
-<rect x="8" y="8" width="120" height="120" rx="28" fill="#E8EEF6" opacity="0"><animate attributeName="opacity" values="0;0.14;0;0" keyTimes="0;0.06;0.14;1" dur="12s" begin="10.0s" repeatCount="indefinite"/></rect>
-<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="3.6s" begin="1.42s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" keyTimes="0;0.5;1"/>
-<path transform="translate(40.0,40.0) scale(2.3333)" fill="#E8EEF6" d="M13.91 2.505c-.873-1.448-2.972-1.448-3.844 0L6.904 7.92a15.478 15.478 0 0 1 8.53 12.811h-2.221A13.301 13.301 0 0 0 5.784 9.814l-2.926 5.06a7.65 7.65 0 0 1 4.435 5.848H2.194a.365.365 0 0 1-.298-.534l1.413-2.402a5.16 5.16 0 0 0-1.614-.913L.296 19.275a2.182 2.182 0 0 0 .812 2.999 2.24 2.24 0 0 0 1.086.288h6.983a9.322 9.322 0 0 0-3.845-8.318l1.11-1.922a11.47 11.47 0 0 1 4.95 10.24h5.915a17.242 17.242 0 0 0-7.885-15.28l2.244-3.845a.37.37 0 0 1 .504-.13c.255.14 9.75 16.708 9.928 16.9a.365.365 0 0 1-.327.543h-2.287c.029.612.029 1.223 0 1.831h2.297a2.206 2.206 0 0 0 1.922-3.31z"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="154" height="154" viewBox="1462 277 154 154" role="img" aria-label="Sentry" text-rendering="geometricPrecision" shape-rendering="geometricPrecision">
+<defs>
+<linearGradient id="sweep" gradientUnits="userSpaceOnUse" x1="-2000" y1="0" x2="0" y2="0"><stop offset="0%" stop-color="#5EB1FF" stop-opacity="0"/><stop offset="50%" stop-color="#5EB1FF" stop-opacity="0.10"/><stop offset="100%" stop-color="#5EB1FF" stop-opacity="0"/><animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="4000 0" dur="9s" repeatCount="indefinite"/></linearGradient>
+</defs>
+<rect width="2000" height="474" rx="28" fill="#0E1520" stroke="#2A3648"/>
+<rect width="2000" height="474" rx="28" fill="url(#sweep)"/>
+<g opacity="0" transform="translate(1475,290)">
+<animate attributeName="opacity" from="0" to="1" begin="1.41s" dur="0.5s" fill="freeze"/>
+<animateTransform attributeName="transform" type="translate" from="1475 302" to="1475 290" begin="1.41s" dur="0.6s" calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1" fill="freeze"/>
+<rect width="128" height="128" rx="30" fill="#141C28" stroke="#2A3648" stroke-width="2"><animate attributeName="stroke" values="#2A3648;#E8EEF6;#2A3648;#2A3648" keyTimes="0;0.06;0.14;1" dur="12s" begin="10.5s" repeatCount="indefinite"/></rect>
+<rect width="128" height="128" rx="30" fill="#E8EEF6" opacity="0"><animate attributeName="opacity" values="0;0.12;0;0" keyTimes="0;0.06;0.14;1" dur="12s" begin="10.5s" repeatCount="indefinite"/></rect>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="3.6s" begin="1.97s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" keyTimes="0;0.5;1"/>
+<path transform="translate(34.0,34.0) scale(2.5000)" fill="#E8EEF6" d="M13.91 2.505c-.873-1.448-2.972-1.448-3.844 0L6.904 7.92a15.478 15.478 0 0 1 8.53 12.811h-2.221A13.301 13.301 0 0 0 5.784 9.814l-2.926 5.06a7.65 7.65 0 0 1 4.435 5.848H2.194a.365.365 0 0 1-.298-.534l1.413-2.402a5.16 5.16 0 0 0-1.614-.913L.296 19.275a2.182 2.182 0 0 0 .812 2.999 2.24 2.24 0 0 0 1.086.288h6.983a9.322 9.322 0 0 0-3.845-8.318l1.11-1.922a11.47 11.47 0 0 1 4.95 10.24h5.915a17.242 17.242 0 0 0-7.885-15.28l2.244-3.845a.37.37 0 0 1 .504-.13c.255.14 9.75 16.708 9.928 16.9a.365.365 0 0 1-.327.543h-2.287c.029.612.029 1.223 0 1.831h2.297a2.206 2.206 0 0 0 1.922-3.31z"/>
 </g>
 </g>
 </svg>
