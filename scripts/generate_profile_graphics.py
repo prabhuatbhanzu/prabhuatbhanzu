@@ -238,21 +238,6 @@ def render_stats(theme: str, stats: dict) -> str:
     return "\n".join(parts)
 
 
-def render_divider(theme: str) -> str:
-    p = PALETTES[theme]
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="720" height="16" viewBox="0 0 720 16" role="img" aria-hidden="true">
-  <defs>
-    <linearGradient id="d" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="{p["accent"]}" stop-opacity="0"/>
-      <stop offset="50%" stop-color="{p["accent"]}" stop-opacity="0.5"/>
-      <stop offset="100%" stop-color="{p["accent"]}" stop-opacity="0"/>
-    </linearGradient>
-  </defs>
-  <rect x="0" y="7" width="720" height="1" fill="url(#d)"/>
-</svg>
-'''
-
-
 def main() -> int:
     data = gh_graphql(QUERY, {"login": LOGIN})
     cal = data["user"]["contributionsCollection"]["contributionCalendar"]
@@ -270,9 +255,6 @@ def main() -> int:
     for theme in ("dark", "light"):
         (ASSETS / f"contributions-{theme}.svg").write_text(render_heatmap(theme, cal, stats), encoding="utf-8")
         (ASSETS / f"stats-{theme}.svg").write_text(render_stats(theme, stats), encoding="utf-8")
-        (ASSETS / f"divider-{theme}.svg").write_text(render_divider(theme), encoding="utf-8")
-    # keep default divider for simplicity pointing to dark; README uses picture
-    (ASSETS / "divider.svg").write_text(render_divider("dark"), encoding="utf-8")
     print("wrote assets to", ASSETS)
     return 0
 

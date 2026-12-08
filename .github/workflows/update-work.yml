@@ -1,10 +1,15 @@
-name: update-work-card
+name: daily-profile-refresh
 on:
   schedule:
     - cron: "15 0 * * *"
+    # Backup run: GitHub often starts scheduled jobs hours late, and a late run
+    # can slip past midnight and skip a day.
+    - cron: "15 12 * * *"
   workflow_dispatch:
 permissions:
   contents: write
+concurrency:
+  group: daily-profile-refresh
 jobs:
   update:
     runs-on: ubuntu-latest
@@ -14,10 +19,15 @@ jobs:
         with:
           python-version: "3.12"
       - run: python3 scripts/update_work_card.py
-      # The card no longer shows a date, so record the refresh date in a hidden file:
-      # this keeps one commit per day.
-      - run: TZ=Asia/Kolkata date +%F > .github/last-refresh.txt
+      # Real contribution data (heatmap + stats). Private contributions are shown on the
+      # profile, so the workflow token can read them; a PAT secret is used if present.
+      - name: Refresh contribution graphics
+        env:
+          GH_TOKEN: ${{ secrets.PROFILE_GRAPHICS_TOKEN || github.token }}
+          GITHUB_LOGIN: ${{ github.repository_owner }}
+        run: python3 scripts/generate_profile_graphics.py
       - uses: stefanzweifel/git-auto-commit-action@v5
         with:
-          commit_message: "chore: refresh work card [skip ci]"
-          file_pattern: assets/v3/work-*.svg .github/last-refresh.txt
+          commit_message: "chore: refresh work card and contribution stats [skip ci]"
+          commit_author: prabhuatbhanzu <298619588+prabhuatbhanzu@users.noreply.github.com>
+          file_pattern: assets/v3/work-*.svg assets/contributions-*.svg assets/stats-*.svg
