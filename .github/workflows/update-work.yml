@@ -14,7 +14,10 @@ jobs:
         with:
           python-version: "3.12"
       - run: python3 scripts/update_work_card.py
+      # The card no longer shows a date, so record the refresh date in a hidden file:
+      # this keeps one commit per day.
+      - run: TZ=Asia/Kolkata date +%F > .github/last-refresh.txt
       - uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: "chore: refresh work card [skip ci]"
-          file_pattern: assets/v3/work-*.svg
+          file_pattern: assets/v3/work-*.svg .github/last-refresh.txt
