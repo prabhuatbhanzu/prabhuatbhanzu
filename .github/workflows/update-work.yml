@@ -13,6 +13,9 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
+    env:
+      # Stamp commits in India time, so each one counts on the local date in the graph.
+      TZ: Asia/Kolkata
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
